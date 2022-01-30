@@ -1,8 +1,8 @@
 # Links
 
-* [SpigotMC](https://www.spigotmc.org//) (I will add it later)
-* [GitHub Releases](https://github.com/WINGS07/JDLogger/releases/)
-* [GitHub BugReport/Suggestion](https://github.com/WINGS07/JDLogger/issues)
+* [SpigotMC](https://www.spigotmc.org/resources/jdlogger-death-logger.99623/)
+* [Releases](https://github.com/WINGS07/JDLogger/releases/)
+* [BugReport/Suggestion](https://github.com/WINGS07/JDLogger/issues)
 
 # Pages
 * [How to configure](https://github.com/WINGS07/JDLogger/wiki/How-to-configure)
