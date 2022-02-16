@@ -69,7 +69,7 @@ DEV:
 ### Date Format Examples:
 ```
 value               output
-dd.MM.yy_HH.mm.ss   21.01.2022_17.10.32
+dd.MM.yy_HH.mm.ss   21.01.22_17.10.32
 dd.MM.yyyy_HH.mm.ss 21.01.2022_17.10.32
 MM.dd.yyyy_HH.mm    01.21.2022_17.10
 yyyy.MM.dd_HH.mm.ss 2022.01.21_17.10.32
