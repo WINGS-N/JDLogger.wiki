@@ -2,7 +2,7 @@
 
 * [SpigotMC](https://www.spigotmc.org/resources/jdlogger-death-logger.99623/)
 * [Releases](https://github.com/WINGS-IO/JDLogger/releases/)
-* [BugReport/Suggestion](https://github.com/WINGS-IO/JDLogger/issues)
+* [Bug Report/Suggestion](https://github.com/WINGS-IO/JDLogger/issues)
 
 # Pages
 * [How to configure](https://github.com/WINGS-IO/JDLogger/wiki/How-to-configure)
