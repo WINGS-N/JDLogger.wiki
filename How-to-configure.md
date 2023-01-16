@@ -8,52 +8,34 @@
 ## Config File Here:
 ```
 # JDLogger Configuration File
-# By WINGS7 💜
-# 
-# Spigot: null
-# Releases: https://github.com/WINGS07/JDLogger/releases
-# BugReport/Suggestion: https://github.com/WINGS07/JDLogger/issues
-# WIKI: https://github.com/WINGS07/JDLogger/wiki
+# WINGS-IO by N
+# Spigot: https://www.spigotmc.org/resources/jdlogger-death-logger.99623/
+# Releases: https://github.com/WINGS-IO/JDLogger/releases
+# Bug Report/Suggestion: https://github.com/WINGS-IO/JDLogger/issues
+# WIKI: https://github.com/WINGS-IO/JDLogger/wiki
 
-ConfigVersion: 11
+ConfigVersion: 12
 LOG:
-  LogInventory: true
-  LogArmor: true
-  DateFormat: dd.MM.yy_HH.mm.ss
-  TimeZone: Asia/Seoul
+  LogInventory: true  # this setting enables or disables recording of player's inventories on death.
+  LogArmor: true  # this setting enables or disables recording of player's armor-inventories on death.
+  DateFormat: dd.MM.yy_HH.mm.ss  # this setting sets the date format.
+  TimeZone: Asia/Seoul  # time zone for death logging.
 LagMeter:
-  enable: true
-  ActivateTPS: 16.0
-  ActivatePING: 700
-  prefix: '[JDL >>> LAGMETER]'
-  LowTPSMessage: You haven't taken damage because tps = %s
-  BigPingMessage: You haven't taken damage because your ping = %s
+  enable: true  # enables or disables all LagMeter features.
+  prefix: '&a[&bJDLogger&a]&r'  # prefix for LagMeter low TPS messages.
+  TPS:
+    ActivateTPS: 18.5  # TPS at which players will stop taking damage, if set to 0 - disabled.
+    LowTPSMessage: '&cYou haven't taken damage because TPS = %s'  # chat message on low TPS damage.
+    LowTPSPreventEntityDamage: true  # prevent player damage mobs and other entities while TPS lower than ActivateTPS?
+    LowTPSEntityDamageMessage: '&cYou can't damage mobs because tps = %s'  # chat message on low TPS entity damage.
+  PING:
+    ActivatePING: 400  #  ping at which players will stop taking damage, if set to 0 - disabled. NOTE: ALL PING TOOLS REQUIRES 1.17+
+    HighPingMessage: '&cYou haven't taken damage because your ping = %s'  # chat message on high ping damage.
+    HighPingPreventEntityDamage: true  # prevent player damage mobs and other entities white his ping bigger than ActivatePING?
+    HighPingEntityDamageMessage: '&cYou can't damage mobs because ping = %s'  # chat message on high ping entity damage.
 DEV:
-  DEBUG: false
+  DEBUG: false  # enables or disables debug-mode, which may be used for bug reporting, enables stack traces and other info in the console.
 ```
-
-## Settings description:
-> **LOG.LogInventory** - This setting enables or disables recording of player's inventories on death.
-
-> **LOG.LogArmor** - This setting enables or disables recording of player's armor-inventories on death.
-
-> **LOG.DateFormat** - this setting sets the date format.
-
-> **LOG.TimeZone** - time zone for death logging.
-
-> **LagMeter.enable** - This setting enables or disables all LagMeter features.
-
-> **LagMeter.ActivateTPS** - TPS at which players will stop taking damage, **if set to 0 - disabled**.
-
-> **LagMeter.ActivatePING** - Ping at which players will stop taking damage, **if set to 0 - disabled**. **NOTE: ALL PING TOOLS REQUIRES 1.17+**
-
-> **LagMeter.prefix** - prefix for LagMeter low tps messages.
-
-> **LagMeter.LowTPSMessage** - chat message on low tps damage.
-
-> **LagMeter.BigPingMessage** - chat message on big ping damage.
-
-> **DEV.DEBUG** - This setting enables or disables debug-mode. May be used for error reporting, enables stack traces and other info in the console.
 
 ***
 
@@ -61,7 +43,7 @@ DEV:
 ## Date Format:
 * dd - day
 * MM - month
-* yy - year (for example, use yy for 2022 = 22, or use yyyy for 2022 = 2022)
+* yy - year (for example, use yy for 2023 = 23, or use yyyy for 2023 = 2023)
 * HH - hour
 * mm - minute
 * ss - seconds
@@ -69,10 +51,10 @@ DEV:
 ### Date Format Examples:
 ```
 value               output
-dd.MM.yy_HH.mm.ss   21.01.22_17.10.32
-dd.MM.yyyy_HH.mm.ss 21.01.2022_17.10.32
-MM.dd.yyyy_HH.mm    01.21.2022_17.10
-yyyy.MM.dd_HH.mm.ss 2022.01.21_17.10.32
+dd.MM.yy_HH.mm.ss   21.01.23_17.10.32
+dd.MM.yyyy_HH.mm.ss 21.01.2023_17.10.32
+MM.dd.yyyy_HH.mm    01.21.2023_17.10
+yyyy.MM.dd_HH.mm.ss 2023.01.21_17.10.32
 ```
 
 ## JAVA Time Zones List:
