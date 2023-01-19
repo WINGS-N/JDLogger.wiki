@@ -8,6 +8,5 @@
 * [How to configure](https://github.com/WINGS-IO/JDLogger/wiki/How-to-configure)
 * [How to use](https://github.com/WINGS-IO/JDLogger/wiki/How-to-use)
 * [Permissions](https://github.com/WINGS-IO/JDLogger/wiki/Permissions)
-* [Other](https://github.com/WINGS-IO/JDLogger/wiki/Other)
 
 ***
